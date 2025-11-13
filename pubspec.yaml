@@ -1,0 +1,26 @@
+name: utsmobile
+description: UTS Pemrograman Mobile - UTSMOBILE by deryl arsyil adzim
+publish_to: "none"
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: ^0.18.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/profile.jpg
+    - assets/images/weather.jpg
+    - assets/images/berita1.jpg
+    - assets/images/berita2.jpg
+    - assets/images/berita3.jpg
+    - assets/images/kontak1.jpg  

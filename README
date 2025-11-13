@@ -1,0 +1,13 @@
+UTSMOBILE - UTS Pemrograman Mobile
+Author: deryl arsyil adzim (NIM: 152022245)
+Deskripsi: Aplikasi mobile sederhana untuk memenuhi UTS Pemrograman Mobile.
+Fitur:
+- Splash screen 5 detik (judul, foto, nama, NIM)
+- Dashboard dengan BottomNavigationBar
+- Biodata (foto, input teks, dropdown, radio, datepicker)
+- Kontak (15 kontak statis)
+- Kalkulator (operasi dasar + kuadrat dan akar)
+- Cuaca (data statis + animasi ikon sederhana)
+- Berita (list berita statis)
+Instruksi: clone repo, tambahkan asset di assets/images, jalankan `flutter pub get`, lalu `flutter run`.
+Screenshots: (sertakan screenshot dari setiap halaman)
